@@ -75,7 +75,7 @@ export default function HomePage() {
                         caseId: demoCase.id,
                       })
                     }
-                    className="rounded bg-navy px-4 py-2 text-sm font-bold text-white transition hover:bg-navy-mid"
+                    className="whitespace-nowrap rounded bg-navy px-4 py-2 text-sm font-bold text-white transition hover:bg-navy-mid"
                   >
                     Run This Case →
                   </button>
